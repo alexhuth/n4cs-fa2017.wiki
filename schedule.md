@@ -31,5 +31,5 @@ Readings should be completed *before* the class that they are listed with.
 |Nov 23	 | NO CLASS (Thanksgiving) | | |
 |Nov 28 ||||
 |Nov 30 ||||
-|Dec 5 |Project Presentations|||
+|Dec 5 |Project Presentations||Project write-up due|
 |Dec 7 |Project Presentations|||
