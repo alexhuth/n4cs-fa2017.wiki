@@ -1,3 +1,5 @@
+# Syllabus
+
 * **Course**: _CS 395 T (51903) Neural Computation (Neuroscience for Computer Scientists)_
 * **Semester**: _Fall 2017_
 * **Location**: GDC 4.516
