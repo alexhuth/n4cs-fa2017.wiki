@@ -13,15 +13,15 @@ Readings should be completed *before* the class that they are listed with.
 |Sep 21 |Model Fitting II|||
 |Sep 26 |Model Fitting III|||
 |Sep 28 |Feature Spaces I|||
-|Oct 3 |Feature Spaces II|||
+|Oct 3 |Feature Spaces II||Problem set 1 out|
 |Oct 5 |Model Comparison I|||
 |Oct 10 |Model Comparison II|||
-|Oct 12 |Lesion Studies|||
-|Oct 17 |Stimulus Perturbation|||
+|Oct 12 |Lesion Studies||Problem set 1 due|
+|Oct 17 |Stimulus Perturbation||Problem set 2 out|
 |Oct 19 ||||
 |Oct 24 ||||
-|Oct 26 ||||
-|Oct 31 ||||
+|Oct 26 |||Problem set 2 due|
+|Oct 31 |||Project proposal due|
 |Nov 2 ||||
 |Nov 7 ||||
 |Nov 9 ||||
