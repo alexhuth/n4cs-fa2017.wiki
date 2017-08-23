@@ -64,6 +64,7 @@ Grading scale for problem sets: problem sets will be returned with feedback less
 
 The presentation and final project write-up will be graded based on rubrics that will be made available to you before the due dates.
 
+## Course Policies & Resources
 
 ### Late Homework & Extension Policy
 
@@ -97,7 +98,7 @@ Students with a documented disability may request appropriate academic accommoda
 * Please notify me as soon as possible if the material being presented in class is not accessible
 * Please notify me if any of the physical space is difficult for you
 
-## University Resources for Students
+### University Resources for Students
 
 #### The Sanger Learning Center
 Did you know that more than one-third of UT undergraduate students use the Sanger Learning Center each year to improve their academic performance? All students are welcome to take advantage of Sanger Center’s classes and workshops, private learning specialist appointments, peer academic coaching, and tutoring for more than 70 courses in 15 different subject areas. For more information, please visit  http://www.utexas.edu/ugs/slc or call 512-471-3614 (JES A332).
