@@ -65,9 +65,9 @@ Grading scale for problem sets: problem sets will be returned with feedback less
 The presentation and final project write-up will be graded based on rubrics that will be made available to you before the due dates.
 
 
-### Extension Policy
+### Late Homework & Extension Policy
 
-Homework must be turned in on the due date in order to receive full credit. Homework turned in less than 1 week late will be accepted but the score will be penalized by 10%. Homework later than 1 week will not be accepted.
+Homework is due **in class** on the noted due date. Homework must be turned in on the due date in order to receive full credit. Homework turned in less than 1 week late will be accepted but the score will be penalized by 10%. Homework later than 1 week will not be accepted.
 
 Late homework will also be accepted under exceptional circumstances (e.g., medical or family emergency) and at the discretion of the instructor (e.g. exceptional denotes a rare event) with no penalty. This policy allowing for exceptional circumstances is not a right, but a privilege and courtesy to be used when needed and not abused. Should you encounter such circumstances, simply email assignment to instructor and note "late submission due to exceptional circumstances". You do not need to provide any further justification or personally revealing information regarding the details. 
 
