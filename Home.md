@@ -82,12 +82,6 @@ Students who violate University rules on academic dishonesty are subject to seve
 
 For further information please visit the Student Judicial Services Web site: http://deanofstudents.utexas.edu/sjs.
 
-### Notice about students with disabilities
-
-The University of Texas at Austin provides appropriate accommodations for qualified students with disabilities. To determine if you qualify, please contact the Dean of Students at 512-471-6529 or UT Services for Students with Disabilities. If they certify your needs, we will work with you to make appropriate arrangements.
-
-UT SSD Website: http://www.utexas.edu/diversity/ddce/ssd
-
 ### Notice about missed work due to religious holy days
 
 By UT Austin policy, you must notify the instructor of your pending absence at least fourteen days prior to the date of observance of a religious holy day. If you must miss a class, an examination, a work assignment, or a project in order to observe a religious holy day, I will give you an opportunity to complete the missed work within a reasonable time after the absence.
