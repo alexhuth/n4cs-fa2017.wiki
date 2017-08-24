@@ -18,12 +18,12 @@ Readings should be completed *before* the class that they are listed with.
 |Oct 10 |Model Comparison II|||
 |Oct 12 |Lesion Studies||Problem set 1 due|
 |Oct 17 |Stimulus Perturbation||Problem set 2 out|
-|Oct 19 ||||
-|Oct 24 ||||
-|Oct 26 |||Problem set 2 due|
-|Oct 31 |||Project proposal due|
-|Nov 2 ||||
-|Nov 7 ||||
+|Oct 19 |DNNs for Vision Introduction|||
+|Oct 24 |DNNs as feature spaces|||
+|Oct 26 |Strategies for interpreting DNNs||Problem set 2 due|
+|Oct 31 |Occlusion maps||Project proposal due|
+|Nov 2 |Backprop|||
+|Nov 7 |Stimulus Optimization|||
 |Nov 9 ||||
 |Nov 14 ||||
 |Nov 16 ||||
