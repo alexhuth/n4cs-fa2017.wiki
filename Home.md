@@ -7,7 +7,7 @@
 
 ### Instructor Contact Information
 * Alexander Huth
-* office hours:  Tue 9:30AM - 11:00AM, Thur 9:30AM - 11:00AM
+* office hours:  Mon 9:30AM - 11:00AM, Wed 9:30AM - 11:00AM
 * office: NHB 3.134
 * email: huth@cs.utexas.edu
 
