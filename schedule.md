@@ -5,8 +5,8 @@ Readings should be completed *before* the class that they are listed with.
 | Date  | Topics  | Readings | Assignments |
 |-------|---------|----------|-------------|
 |Aug 31| Introduction| ||
-|Sep 5 |Strategies for Cognitive Neuroscience| Marr ||
-|Sep 7 |Natural Stimuli|||
+|Sep 5 |Strategies for Cognitive Neuroscience| ||
+|Sep 7 |Natural Stimuli|Read Marr||
 |Sep 12 |Data Quality I |||
 |Sep 14 |Data Quality II|||
 |Sep 19 |Model Fitting I|||
