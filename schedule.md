@@ -1,18 +1,14 @@
-This is the tentative course schedule. It will be updated!
-
-Readings should be completed *before* the class that they are listed with.
-
 | Date   | Topics                                                                             | Readings  | Assignments          |
 | ------ | ---------------------------------------------------------------------------------- | --------- | -------------------- |
 | Aug 31 | [Introduction](../../blob/master/lecture_slides/00-intro.pdf)                      |           |                      |
 | Sep 5  | [Intro to neuroscience](../../blob/master/lecture_slides/01-howtoneuroscience.pdf) |           |                      |
 | Sep 7  | [Experimental design](../../blob/master/lecture_slides/02-experimentaldesign.pdf)  | Read Marr |                      |
 | Sep 12 | Experimental design II (natural stimuli)                                           |           |                      |
-| Sep 14 | Data Quality I                                                                     |           |                      |
-| Sep 19 | Data Quality II                                                                    |           |                      |
-| Sep 21 | Model Fitting I                                                                    |           |                      |
-| Sep 26 | Model Fitting II                                                                   |           |                      |
-| Sep 28 | Model Fitting III                                                                  |           |                      |
+| Sep 14 | System Identification                                                              |           |                      |
+| Sep 19 | Model Fitting I                                                                    |           |                      |
+| Sep 21 | Model Fitting II                                                                   |           |                      |
+| Sep 26 | Model Fitting III - Tikhonov Regression                                            |           |                      |
+| Sep 28 | Data Quality I                                                                     |           |                      |
 | Oct 3  | Feature Spaces I                                                                   |           | Problem set 1 out    |
 | Oct 5  | Feature Spaces II                                                                  |           |                      |
 | Oct 10 | Model Comparison I                                                                 |           |                      |
