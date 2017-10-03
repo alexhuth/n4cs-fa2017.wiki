@@ -12,13 +12,13 @@
 | Oct 3  | Feature Spaces I                                                                   |           | Problem set 1 out    |
 | Oct 5  | Feature Spaces II                                                                  |           |                      |
 | Oct 10 | Model Comparison I                                                                 |           |                      |
-| Oct 12 | Model Comparison II                                                                |           | Problem set 1 due    |
-| Oct 17 | Lesion Studies                                                                     |           | Problem set 2 out    |
-| Oct 19 | Stimulus Perturbation                                                              |           |                      |
+| Oct 12 | Model Comparison II                                                                |           |     |
+| Oct 17 | Lesion Studies                                                                     |           | Problem set 1 due    |
+| Oct 19 | Stimulus Perturbation                                                              |           | Problem set 2 out                     |
 | Oct 24 | DNNs for Vision Introduction                                                       |           |                      |
-| Oct 26 | DNNs as feature spaces                                                             |           | Problem set 2 due    |
+| Oct 26 | DNNs as feature spaces                                                             |           |     |
 | Oct 31 | Strategies for interpreting DNNs                                                   |           | Project proposal due |
-| Nov 2  | Occlusion maps                                                                     |           |                      |
+| Nov 2  | Occlusion maps                                                                     |           | Problem set 2 due                     |
 | Nov 7  | Backprop                                                                           |           |                      |
 | Nov 9  | Stimulus Optimization                                                              |           |                      |
 | Nov 14 |                                                                                    |           |                      |
