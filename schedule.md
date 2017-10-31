@@ -18,7 +18,7 @@
 | Oct 24 | [Model Comparison](../../blob/master/lecture_slides/13-modelcomparison.pdf)                                                      |           |                      |
 | Oct 26 | [Volterra & Kernel Regression](../../blob/master/lecture_slides/14-kernelregression.pdf)                                                             |           |     | Problem set 2 out
 | Oct 31 | [Neural Networks](../../blob/master/lecture_slides/15-neuralnetworks.pdf)                                                  |           | |
-| Nov 2  | [Paper discussion: Eickenberg et al., "Seeing it all.."](../../blob/master/readings/nov2-Eickenberg2017.pdf)                                                                    | Read Eickenberg et al.           | Project proposal due                     |
+| Nov 2  | [Paper discussion: Eickenberg et al.](../../blob/master/readings/nov2-Eickenberg2017.pdf)                                                                    | Read Eickenberg et al.           | Project proposal due                     |
 | Nov 7  |                                                                           |           |                      |
 | Nov 9  |                                                              |           |                      |
 | Nov 14 |                                                                                    |           |                      |
